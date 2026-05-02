@@ -1,0 +1,12 @@
+global:
+  scrape_interval: __SCRAPE_INTERVAL__
+  evaluation_interval: __EVAL_INTERVAL__
+
+scrape_configs:
+  - job_name: prometheus
+    static_configs:
+      - targets:
+          - localhost:__SELF_PORT__
+    basic_auth:
+      username: __ADMIN_USER__
+      password: __ADMIN_PASSWORD__
