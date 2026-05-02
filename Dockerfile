@@ -11,7 +11,6 @@ RUN apt-get update \
 
 COPY --from=prom /bin/prometheus /usr/local/bin/prometheus
 COPY --from=prom /bin/promtool /usr/local/bin/promtool
-COPY --from=prom /usr/share/prometheus /usr/share/prometheus
 
 RUN mkdir -p /etc/prometheus /prometheus
 

@@ -46,8 +46,6 @@ ARGS=(
   --config.file=/etc/prometheus/prometheus.yml
   --storage.tsdb.path="${PROM_DATA_DIR}"
   --storage.tsdb.retention.time="${RETENTION_TIME}"
-  --web.console.libraries=/usr/share/prometheus/console_libraries
-  --web.console.templates=/usr/share/prometheus/consoles
   --web.enable-lifecycle
   --web.config.file=/etc/prometheus/web-config.yml
   --web.listen-address="0.0.0.0:${LISTEN_PORT}"
